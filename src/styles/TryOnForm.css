@@ -1,0 +1,103 @@
+.tryon-form-container {
+    position: fixed;
+    bottom: 20px;
+    right: 300px; /* Adjust to sit beside TryOnPopup */
+    width: 380px; /* Slightly increased width for better input field fit */
+    background-color: #fff;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: -2px 0 15px rgba(0, 0, 0, 0.2);
+    z-index: 9998;
+    animation: fadeIn 0.5s ease;
+    font-family: "Segoe UI", sans-serif;
+    overflow-y: auto;
+  }
+  
+  .close-btn {
+    background: none;
+    border: none;
+    font-size: 20px;
+    float: right;
+    cursor: pointer;
+    color: #999;
+    transition: color 0.2s;
+  }
+  
+  .close-btn:hover {
+    color: #333;
+  }
+  
+  h3 {
+    margin-top: 0;
+    font-size: 18px;
+    color: #63394f;
+    font-weight: 600;
+  }
+  
+  .form-section {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px; /* Adjusted spacing between sections */
+  }
+  
+  .form-group {
+    flex: 1 1 45%;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .form-group label {
+    margin-bottom: 6px;
+    font-size: 15px;
+    color: #444;
+  }
+  
+  input, select {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 14px;
+    transition: border-color 0.3s;
+  }
+  
+  input:focus, select:focus {
+    border-color: #63394f;
+  }
+  
+  .radio-group {
+    display: flex;
+    flex-direction: column;
+    gap: 10px; /* Slightly increased spacing for radio buttons */
+  }
+
+  
+  
+  .submit-btn {
+    margin-top: 20px;
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(135deg, #8a445d, #63394f);
+    color: white;
+    font-weight: 600;
+    border: none;
+    border-radius: 30px; /* Slightly rounded for a modern feel */
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+  
+  .submit-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(85, 36, 62, 0.4);
+  }
+  
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateX(20%);
+    }
+    to {
+      opacity: 1;
+      transform: translateX(0);
+    }
+  }
+  

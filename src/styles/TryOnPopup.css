@@ -1,0 +1,102 @@
+.tryon-popup-overlay {
+  position: fixed;
+  bottom: 20px; /* Position the popup 20px from the bottom */
+  right: 0;
+  width: 280px;
+  background-color: white;
+  border-left: 2px solid #ff6b6b;
+  box-shadow: -2px 0 8px rgba(0, 0, 0, 0.2);
+  z-index: 9999;
+  padding: 20px;
+  animation: slideIn 0.5s ease forwards;
+  border-top-left-radius: 10px;
+  border-bottom-left-radius: 10px;
+  transition: all 0.3s ease;
+}
+
+.tryon-popup-overlay.minimized {
+  width: 40px; /* Minimized size */
+  height: 40px;
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: none;
+  padding: 0;
+  border: none;
+}
+
+.tryon-popup {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.tryon-popup h5 {
+  margin: 0;
+  color: #63394f;
+}
+
+.tryon-popup p {
+  margin: 0;
+  color: #444;
+}
+
+.popup-link {
+  background: linear-gradient(135deg, #8a445d, #63394f);
+  color: white;
+  font-weight: bold;
+  text-align: center;
+  padding: 10px;
+  text-decoration: none;
+  border-radius: 25px;
+  transition: all 0.3s ease;
+}
+
+.popup-link:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 15px rgba(85, 36, 62, 0.4);
+}
+
+.close-btn {
+  background: none;
+  border: none;
+  font-size: 16px;
+  align-self: flex-end;
+  cursor: pointer;
+  color: #999;
+  transition: color 0.2s;
+}
+
+.close-btn:hover {
+  color: #333;
+}
+
+/* Small reopen button when minimized */
+.reopen-btn {
+  font-size: 20px;
+  color: white;
+  background-color: #ff6b6b;
+  border: none;
+  cursor: pointer;
+  padding: 10px;
+  border-radius: 50%;
+  transition: all 0.3s ease;
+}
+
+.reopen-btn:hover {
+  background-color: #63394f;
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateX(100%);
+  }
+  to {
+    transform: translateX(0%);
+  }
+}

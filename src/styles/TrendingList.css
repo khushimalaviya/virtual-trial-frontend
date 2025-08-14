@@ -1,0 +1,33 @@
+/* 🔥 Trending Section */
+.trending-list {
+  margin-top: 3rem;
+}
+
+.trending-list h3 {
+  font-weight: bold;
+  color: #6b1e3a;
+}
+
+.trending-card {
+  transition: transform 0.3s ease;
+  border-radius: 12px;
+  background-color: #fff;
+  box-shadow: 0 6px 15px rgba(200, 180, 180, 0.3);
+}
+
+.trending-card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 12px 22px rgba(0, 0, 0, 0.1);
+}
+
+.trending-card .card-title {
+  font-size: 1rem;
+  font-weight: bold;
+}
+
+.trending-card .btn {
+  margin-top: 0.5rem;
+  font-size: 0.85rem;
+  padding: 6px 18px;
+  border-radius: 20px;
+}
